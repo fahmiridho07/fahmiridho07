@@ -18,7 +18,9 @@ jobs:
         with:
           github_user_name: fahmiridho07
           outputs: |
-            dist/snake.svg?color_snake=%23FF6B6B&color_dots=%230D1117,%2330363D,%2361DAFB,%23C4B5FD,%23F4B942
+            dist/snake-light.svg?color_snake=%23C92E3E&color_dots=%23EFEEEC,%23D6D5D0,%239EA2AA,%235F656F,%2316181D
+            dist/snake-dark.svg?color_snake=%23E04556&color_dots=%23161B22,%232A2F38,%234A515E,%237D8490,%23D8D7D3
+            dist/snake.svg?color_snake=%23C92E3E&color_dots=%23EFEEEC,%23D6D5D0,%239EA2AA,%235F656F,%2316181D
 
       - name: Publish snake
         uses: crazy-max/ghaction-github-pages@v4
